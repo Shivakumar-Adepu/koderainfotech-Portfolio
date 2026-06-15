@@ -1,0 +1,113 @@
+.about-section {
+  background: var(--bg-deep);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.about-description {
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 32px;
+  animation: fadeInUp 0.6s ease both;
+}
+
+.about-mission {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  background: rgba(8, 71, 66, 0.1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  animation: fadeInUp 0.6s 0.2s ease both;
+  transition: all 0.3s;
+}
+
+.about-mission:hover {
+  border-color: var(--brand);
+  background: rgba(8, 71, 66, 0.18);
+}
+
+.mission-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.mission-title {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--brand-glow);
+  margin-bottom: 6px;
+}
+
+.mission-text {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ── Highlight Cards ── */
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.highlight-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--bg-mid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.5s ease both;
+  cursor: default;
+}
+
+.highlight-card:hover {
+  border-color: var(--brand);
+  background: var(--bg-card);
+  transform: translateX(6px);
+  box-shadow: var(--glow);
+}
+
+.highlight-icon {
+  font-size: 28px;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(8, 71, 66, 0.2);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.highlight-title {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.highlight-desc {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

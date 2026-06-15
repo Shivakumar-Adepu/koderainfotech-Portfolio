@@ -1,0 +1,18 @@
+{
+  "name": "kodera_portfolio",
+  "version": "1.0.0",
+  "description": "Kodera Infotech Portfolio",
+  "private": true,
+  "workspaces": [
+    "portfolio/client",
+    "portfolio/server"
+  ],
+  "scripts": {
+    "client": "npm start --workspace=portfolio/client",
+    "server": "npm run dev --workspace=portfolio/server",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
